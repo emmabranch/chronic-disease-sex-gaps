@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About the data",
+    "section": "",
+    "text": "The data: the Canadian Chronic Disease Surveillance System (CCDSS) from the Public Health Agency of Canada, 2000-01 to 2024-25. Years are fiscal years, so \"2024\" means April 2024 to March 2025.\n\"Recorded\" rates: people with a diagnosis recorded in doctor billing and hospital records. People who have a condition but haven't been diagnosed aren't counted.\nSex: as recorded in provincial and territorial health insurance registries.\nThe ratio: the female rate divided by the male rate, using age-standardized rates so places with older or younger populations can be compared. Above 1 means recorded more in females; below 1, more in males.\nUncertainty: each ratio has a 95% confidence interval built from PHAC's published intervals. Wide intervals mean we can't be sure.\n\"Different from Canada\": only flagged when the intervals don't overlap and the ratio differs by more than 10%.\nThe age page: uses crude rates within each age group, for the latest year only.\nThe findings: every number was checked against the CCDSS data and holds across the last 3 years. Reasons come from published research and are possible explanations, not proof.\nLeft out: estimates that PHAC suppressed or didn't report. Estimates marked \"interpret with caution\" are shown with an open circle.\nWhat this can't tell you: a difference in recorded rates can come from who gets tested and diagnosed, not only from who gets ill."
+  },
+  {
+    "objectID": "about.html#getdata",
+    "href": "about.html#getdata",
+    "title": "About the data",
+    "section": "Get the data",
+    "text": "Get the data\nFree to use. Please credit both the Public Health Agency of Canada and this site.\n\n\nFemale to male ratios: every condition, place, year, and measure, with female and male rates and 95% confidence intervals. Download CSV\nRatios by age group: latest year, crude rates. Download CSV\nThe original data: CCDSS data tool, Public Health Agency of Canada. Open Government Licence – Canada.\nCite this site:  Copy"
+  },
+  {
+    "objectID": "since-2000.html",
+    "href": "since-2000.html",
+    "title": "What’s changed since 2000?",
+    "section": "",
+    "text": "Each line is one condition in : the female to male ratio in the first year with data (left) and in the year you've chosen (right). Thick blue lines are gaps that flipped from one side to the other.\n Place\n MeasureLiving with itNew diagnoses\n Year \n SortBy gapA to Z\n Copy link to this view"
+  },
+  {
+    "objectID": "every-gap.html",
+    "href": "every-gap.html",
+    "title": "Every gap, everywhere",
+    "section": "",
+    "text": "Place\n MeasureLiving with itNew diagnoses\n Year \n SortBy gapA to Z\n Copy link to this view"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Tipping the Scales",
+    "section": "",
+    "text": "Portfolio project · Python · Quarto · open data\n\nTipping the scales. Who gets diagnosed, across Canada.\nRecorded rates of 21 chronic conditions in women and men, for every province and territory, 2000-01 to 2024-25.\nSee the findings Explore the data Code on GitHub"
+  },
+  {
+    "objectID": "explore.html",
+    "href": "explore.html",
+    "title": "Explore the gaps",
+    "section": "",
+    "text": "Place\n MeasureLiving with itNew diagnoses\n Year \n SortBy gapA to Z\n Copy link to this view \n\n The gap explorerFemale to male ratio of age-standardized rates. Hover a dot for the numbers; click a row to open it.\n  \n  ● | Canada● other provinces and territories○ interpret with caution"
+  },
+  {
+    "objectID": "by-age.html",
+    "href": "by-age.html",
+    "title": "How the gap changes with age",
+    "section": "",
+    "text": "Each row is a condition and each column is an age group, in . Pick an age to see its biggest gaps. Rows marked FLIPS lean at least 10% one way at some ages and at least 10% the other way at others.\n Place\n MeasureLiving with itNew diagnoses\n Year \n SortBy gapA to Z\n Copy link to this view \n\n\n\"F 2.8×\" means recorded 2.8 times more in females; \"M 1.5×\" means 1.5 times more in males. The more yellow the box, the bigger the gap. Dashed, pale boxes could be chance. These are crude rates within each age group for . Age groups vary a little by condition: hover a box for the exact range."
+  },
+  {
+    "objectID": "deep-dive.html",
+    "href": "deep-dive.html",
+    "title": "Deep dive",
+    "section": "",
+    "text": "New diagnosesLiving with it"
+  },
+  {
+    "objectID": "deep-dive.html#how-big-is-the-gap-between-females-and-males-in-relative-and-absolute-terms",
+    "href": "deep-dive.html#how-big-is-the-gap-between-females-and-males-in-relative-and-absolute-terms",
+    "title": "Deep dive",
+    "section": "1. How big is the gap between females and males, in relative and absolute terms?",
+    "text": "1. How big is the gap between females and males, in relative and absolute terms?\n\n\nDots: female to male ratio with 95% CI. Bars: extra cases, to the left if more in males and to the right if more in females.\nHow this was worked outRatio: female age-standardized rate divided by male rate, with a 95% confidence interval from PHAC's published intervals on the log scale. Rate difference: female rate minus male rate, with a 95% confidence interval assuming the two estimates are independent. Both are for Canada, 2024-25. Age-standardized rates are per the population each condition covers (for example, people aged 40 and over for osteoporosis), so differences are per that population, not per all Canadians.\nDownload results (CSV)"
+  },
+  {
+    "objectID": "deep-dive.html#does-the-gap-between-females-and-males-really-differ-between-provinces",
+    "href": "deep-dive.html#does-the-gap-between-females-and-males-really-differ-between-provinces",
+    "title": "Deep dive",
+    "section": "2. Does the gap between females and males really differ between provinces?",
+    "text": "2. Does the gap between females and males really differ between provinces?\n\n\n\nHow this was worked outFor each condition, the 13 provincial and territorial ratios (log scale) were combined in a random-effects meta-analysis (DerSimonian and Laird). \"Typical spread\" is the between-place standard deviation (tau) shown as a percentage. The prediction interval shows where a typical province's ratio would be expected to fall. I² is also shown, but because CCDSS estimates are very precise, I² is high for almost every condition and says little here. Places with suppressed or unreliable estimates are left out, and conditions with fewer than 5 places are not shown. Canada's own estimate is not included in the pooling.\nDownload results (CSV)"
+  },
+  {
+    "objectID": "deep-dive.html#is-the-gap-between-females-and-males-changing-over-time",
+    "href": "deep-dive.html#is-the-gap-between-females-and-males-changing-over-time",
+    "title": "Deep dive",
+    "section": "3. Is the gap between females and males changing over time?",
+    "text": "3. Is the gap between females and males changing over time?\n\n\nBlue ▼ the gap is shrinking (narrowing). Yellow ▲ the gap is growing (widening). Black: flipped from one sex to the other. Grey: no clear change.\nHow this was worked outFor Canada, the log ratio was regressed on year using weighted least squares (weights from each year's variance, with the error scaled to the spread of the residuals). The slope is shown as the average percent change in the ratio per year, with a 95% confidence interval. \"Narrowing\" means the ratio is moving towards 1 (equal), \"widening\" means away from 1, and \"flipped\" means it crossed from one side to the other by more than 5%. Years are fitted as a straight line, so short-term changes (for example, coding changes or the COVID-19 pandemic) are smoothed over, and year-to-year correlation is not modelled. Trends in \"living with it\" change slowly by nature, so new diagnoses are the better guide to what is happening now.\nDownload results (CSV)"
+  }
+]

@@ -1,0 +1,30 @@
+---
+title: "Tipping the Scales"
+---
+
+::::: {.hero-full .column-screen}
+
+```{=html}
+<div class="hero-bg" id="hbg" aria-hidden="true"></div>
+<img class="hero-motif" src="images/motif.svg" alt="">
+```
+
+:::: {.hero-inner}
+
+[Portfolio project · Python · Quarto · open data]{.eyebrow}
+
+# Tipping the scales. [Who gets diagnosed, across Canada.]{.accent}
+
+Recorded rates of 21 chronic conditions in women and men, for every province and territory, 2000-01 to 2024-25.
+
+[See the findings](findings.qmd){.btn .btn-accent} [Explore the data](explore.qmd){.btn .btn-ghost} [Code on GitHub](https://github.com/emmabranch/chronic-disease-sex-gaps){.btn .btn-ghost}
+
+[]{#hnote .hero-note}
+
+::::
+
+:::::
+
+```{=html}
+<div class="stat-row lift" id="finds" data-page="home" aria-label="Key findings"></div>
+```

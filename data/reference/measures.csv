@@ -1,0 +1,5 @@
+indicator,measure,standardization,type
+1,Age-standardized prevalence,age-standardized,prevalence
+2,Crude prevalence,crude,prevalence
+3,Age-standardized incidence rate,age-standardized,incidence
+4,Crude incidence rate,crude,incidence

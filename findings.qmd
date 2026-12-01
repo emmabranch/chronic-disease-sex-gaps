@@ -1,0 +1,11 @@
+---
+title: "The findings"
+subtitle: '14 findings, each checked against the CCDSS data and consistent across the last 3 years. Reasons come from published research and are possible explanations, not proof. Use "Show in the charts" to see the numbers behind each one.'
+---
+
+::: {.column-page}
+```{=html}
+<div data-page="findings"><div id="findings"></div></div>
+```
+:::
+

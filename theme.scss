@@ -1,0 +1,34 @@
+/* Tipping the Scales: project colours (cobalt and lemon, Pop hero style) */
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+:root {
+  --eb-accent: #2340FF;
+  --eb-accent-light: #9FB0FF;
+  --eb-accent-2: #FFE135;
+  --eb-pop: #FFE135;
+  /* Pop hero style: hero in the bright pop colour, ink text, main accent words, ink button */
+  --eb-hero-shade: 255, 225, 53;
+  --eb-hero-ink: #111111;
+  --eb-hero-accent: var(--eb-accent);
+  --eb-hero-btn: #111111;
+  --eb-hero-btn-ink: #F3EEE3;
+  --eb-hero-btn-shadow: #111111;
+  --eb-stripe: var(--eb-accent);
+}
+
+/* Home page: the hero carries the title, so the standard title block is hidden */
+body:has(.hero-full) #title-block-header { display: none; }
+
+/* Pages without a hero: a little more space under the navbar */
+main.content:not(:has(.hero-full)) #title-block-header { margin-top: 1.5rem; }
+
+/* Hero note is a short line of small print */
+.hero-full .hero-note { display: block; line-height: 1.5; }
+
+/* Ghost buttons on the lemon hero */
+.hero-full .btn-ghost { background: #ffffff; color: #111111; }
+
+/* Key findings boxes open a finding: keep the stat box look */
+button.stat-box { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; }
+

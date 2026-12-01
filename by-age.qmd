@@ -1,0 +1,18 @@
+---
+title: "How the gap changes with age"
+---
+
+::: {.column-page}
+```{=html}
+<div data-page="age"><p class="sub">Each row is a condition and each column is an age group, in <b id="ageplace"></b>. Pick an age to see its biggest gaps. Rows marked <span class="flipb">FLIPS</span> lean at least 10% one way at some ages and at least 10% the other way at others.</p><div class="controls" role="group" aria-label="Choose what to show">
+ <div><label for="pt">Place</label><select id="pt"></select></div>
+ <div><label>Measure</label><div class="seg" id="measure"><button data-m="1" aria-pressed="true">Living with it</button><button data-m="3" aria-pressed="false">New diagnoses</button></div></div>
+ <div><label for="year">Year</label><input type="range" id="year" min="2000" max="2024" step="1" value="2024" aria-describedby="yrout"> <span class="yr" id="yrout"></span></div>
+ <div><label>Sort</label><div class="seg" id="sort"><button data-s="gap" aria-pressed="true">By gap</button><button data-s="name" aria-pressed="false">A to Z</button></div></div>
+ <div><button class="share" id="share">Copy link to this view</button> <span id="copied" class="note"></span></div>
+</div>
+<div class="panel"><div class="agechips" id="agechips" role="group" aria-label="Pick an age group"></div><div class="agegrid"><div style="overflow-x:auto"><div class="agewrap"><div class="ageband" id="ageband"></div><div id="ageheat"></div></div></div><div class="agetop" id="agetop" aria-live="polite"></div></div>
+<p class="note">"F 2.8×" means recorded 2.8 times more in females; "M 1.5×" means 1.5 times more in males. The more yellow the box, the bigger the gap. Dashed, pale boxes could be chance. These are crude rates within each age group for <span id="ageyr"></span>. Age groups vary a little by condition: hover a box for the exact range.</p></div></div>
+```
+:::
+

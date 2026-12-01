@@ -1,0 +1,23 @@
+---
+title: "Explore the gaps"
+subtitle: 'Pick a place, measure, and year, then click any condition to see its story.'
+---
+
+::: {.column-page}
+```{=html}
+<div data-page="explore"><div class="controls" role="group" aria-label="Choose what to show">
+ <div><label for="pt">Place</label><select id="pt"></select></div>
+ <div><label>Measure</label><div class="seg" id="measure"><button data-m="1" aria-pressed="true">Living with it</button><button data-m="3" aria-pressed="false">New diagnoses</button></div></div>
+ <div><label for="year">Year</label><input type="range" id="year" min="2000" max="2024" step="1" value="2024" aria-describedby="yrout"> <span class="yr" id="yrout"></span></div>
+ <div><label>Sort</label><div class="seg" id="sort"><button data-s="gap" aria-pressed="true">By gap</button><button data-s="name" aria-pressed="false">A to Z</button></div></div>
+ <div><button class="share" id="share">Copy link to this view</button> <span id="copied" class="note"></span></div>
+</div><div class="grid">
+ <div class="panel"><h2>The gap explorer</h2><p class="sub">Female to male ratio of age-standardized rates. Hover a dot for the numbers; click a row to open it.</p>
+  <svg id="dots" role="img" aria-label="Dot chart of female to male ratios by condition"></svg>
+  <div class="legend"><span><b style="color:#2340FF">●</b> <span id="lg1"></span></span><span><b>|</b> Canada</span><span style="color:#8a8275">● other provinces and territories</span><span>○ interpret with caution</span></div>
+ </div>
+ <div class="panel card" id="card"></div>
+</div></div>
+```
+:::
+

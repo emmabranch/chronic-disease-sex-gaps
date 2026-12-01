@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - findings.qmd
+    - explore.qmd
+    - every-gap.qmd
+    - by-age.qmd
+    - since-2000.qmd
+    - deep-dive.qmd
+    - about.qmd
+  resources:
+    - assets/
+    - images/motif.svg
+    - .nojekyll
+
+website:
+  title: "Tipping the Scales"
+  site-url: https://emmabranch.github.io/chronic-disease-sex-gaps/
+  repo-url: https://github.com/emmabranch/chronic-disease-sex-gaps
+  favicon: images/favicon.png
+  navbar:
+    logo: images/motif.svg
+    logo-alt: ""
+    left:
+      - href: findings.qmd
+        text: Findings
+      - href: explore.qmd
+        text: Explore
+      - href: every-gap.qmd
+        text: Every gap
+      - href: by-age.qmd
+        text: By age
+      - href: since-2000.qmd
+        text: Since 2000
+      - href: deep-dive.qmd
+        text: Deep dive
+      - href: about.qmd
+        text: About the data
+    right:
+      - icon: github
+        href: https://github.com/emmabranch/chronic-disease-sex-gaps
+        aria-label: Code on GitHub
+  page-footer:
+    center: "Data: Public Health Agency of Canada, Canadian Chronic Disease Surveillance System (CCDSS), Open Government Licence – Canada. Rates are diagnoses recorded in provincial and territorial health records, not everyone who has the condition. Independent portfolio project by Emma Branch. Not affiliated with or endorsed by the Public Health Agency of Canada."
+
+format:
+  html:
+    theme: [flatly, brand, brand.scss, theme.scss]
+    css: assets/css/app.css
+    include-after-body: [footer.html, assets/app-shell.html]
+    toc: false

@@ -1,0 +1,127 @@
+:root{color-scheme:light;--ink:#111;--paper:#F3EEE3;--lemon:#FFE135;--cob:#2340FF;--grey:#C9C1B3;--muted:#5A544A}
+*{box-sizing:border-box}
+svg text{fill:#111}
+.panel,.controls,.sentence,.tile,select,.seg button,.share{color:#111}
+.eyebrow{display:inline-block;font:700 11px "Space Mono",monospace;text-transform:uppercase;letter-spacing:.06em;background:var(--paper);border:2px solid var(--ink);padding:3px 8px}
+.barcode{display:flex;height:44px;border:2px solid var(--ink);margin-top:18px;max-width:46rem;background:#fff}
+.barcode div{flex:1;border-right:1.5px solid var(--ink);cursor:pointer}
+.barcode div:last-child{border-right:0}
+.barcode div:hover,.barcode div:focus{outline:3px solid var(--ink);outline-offset:-3px}
+.bclab{display:flex;justify-content:space-between;max-width:46rem;font:11px "Space Mono",monospace;margin-top:4px}
+.controls{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:end;margin:30px 0 14px;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:14px 16px}
+.controls label{display:block;font-weight:700;font-size:.85rem;margin-bottom:4px}
+select,input[type=range]{font:inherit}
+select{border:2px solid var(--ink);padding:5px 8px;background:#fff;border-radius:0;font-weight:600}
+.seg{display:inline-flex;border:2px solid var(--ink)}
+.seg button{font:inherit;font-weight:700;font-size:.9rem;background:#fff;border:0;padding:6px 10px;cursor:pointer}
+.seg button+button{border-left:2px solid var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--lemon)}
+.yr{font:700 1.1rem "Space Mono",monospace;min-width:4.6rem;display:inline-block}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.panel{background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:14px 16px}
+.panel h2{font-size:1.35rem;margin:.1rem 0 .2rem;letter-spacing:-.02em}
+.sub{color:var(--muted);font-size:.9rem;margin:0 0 .6rem}
+.card{position:sticky;top:12px}
+.sentence{font-size:1.25rem;font-weight:700;line-height:1.3;background:var(--lemon);border:2px solid var(--ink);padding:10px 12px;margin:.4rem 0 .8rem}
+.sentence b{color:var(--cob)}
+.note{font-size:.8rem;color:var(--muted);line-height:1.4}
+.legend{font-size:.82rem;margin-top:6px}
+.legend span{margin-right:12px;white-space:nowrap}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:.82rem;line-height:1.4;padding:8px 10px;max-width:290px;z-index:20;display:none;border:2px solid var(--lemon)}
+.row{cursor:pointer}
+.row:hover .rowbg{fill:#FFF6C2}
+.row.sel .rowbg{fill:#FFE135}
+.tiles{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-top:6px}
+.tile{border:2px solid var(--ink);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 .78rem "Space Mono",monospace;cursor:pointer;text-align:center;line-height:1.15}
+.tile small{font-weight:400;font-size:.68rem}
+.tile.cur{outline:3px solid var(--cob);outline-offset:1px}
+.smallprint ul{margin:0;padding-left:1.2rem;line-height:1.5}
+.smallprint li{margin:.4rem 0}
+.shoprow2{display:flex;align-items:flex-end;justify-content:center;gap:40px;flex-wrap:wrap}
+.shoptext{color:#fff;max-width:380px;align-self:center;padding-bottom:30px}
+.shoptext b{display:block;font:800 clamp(2.6rem,6vw,3.6rem)/1 "Bricolage Grotesque",sans-serif;color:#FFE135;letter-spacing:-.03em}
+.shoptext p{font-size:1.15rem}
+.bigbtn{font-size:1.05rem;padding:9px 18px}
+.bookpage{background:#FFF4DC;border:2px solid #111;padding:10px 12px 12px;box-shadow:3px 3px 0 rgba(0,0,0,.4)}
+.bookpage svg{width:100%;height:auto;display:block}
+.fgh{font:800 1.3rem "Bricolage Grotesque",sans-serif;margin:1.4rem 0 .6rem}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr}}
+.fcard{background:#fff;border:2px solid #111;box-shadow:4px 4px 0 #111;padding:14px 16px;display:flex;flex-direction:column}
+.fchead{display:flex;gap:12px;align-items:center}
+.fcard h4{margin:.1rem 0;font:800 1.15rem "Bricolage Grotesque",sans-serif}
+.fbig{font:800 1.35rem "Bricolage Grotesque",sans-serif;color:#2340FF}
+.fcard p{margin:.5rem 0 0;line-height:1.45}
+.fbtns{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:12px}
+.fbtns .share{font-size:.78rem}
+.dh{font:800 1.35rem "Bricolage Grotesque",sans-serif;margin:1.8rem 0 .3rem;border-left:8px solid #2340FF;padding-left:10px}
+.dsum{line-height:1.5;margin:.2rem 0 .8rem}
+.dmeth{margin:.6rem 0}
+.dmeth summary{cursor:pointer;font-weight:700}
+.dcsv{font-size:.78rem}
+#d1,#d2,#d3{display:block;min-width:720px;width:100%}
+.controls[hidden]{display:none!important}
+.ftag{font:700 .7rem "Space Mono",monospace;margin-top:2px;opacity:.7}
+.agewrap{position:relative}
+.ageband{position:absolute;background:#fff;border:3px solid #111;border-radius:8px;z-index:0;pointer-events:none}
+.ageheat{position:relative;z-index:1}
+.ageheat th.colsel{background:#111;color:#FFE135;border-radius:4px}
+.ageheat{border-collapse:separate;border-spacing:3px;font-size:.78rem;width:100%;min-width:560px}
+.ageheat th{font:700 .72rem "Space Mono",monospace;padding:2px 4px;white-space:nowrap}
+.ageheat th.rowh{text-align:right;font:600 .82rem "Bricolage Grotesque",sans-serif}
+.ageheat td{border:1.5px solid #111;text-align:center;font:700 .7rem "Space Mono",monospace;padding:6px 2px;cursor:pointer;min-width:52px}
+.ageheat td.na{border-color:#DDD;color:#aaa;cursor:default}
+.ageheat td.faint{border-style:dashed}
+.ageheat td:hover{outline:3px solid #2340FF}
+.flipb{display:inline-block;font:700 .6rem "Space Mono",monospace;background:#111;color:#FFE135;padding:1px 5px;margin-left:5px;vertical-align:middle}
+.agechips{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
+.agechips button{all:unset;cursor:pointer;font:700 .8rem "Space Mono",monospace;border:2px solid #111;padding:5px 10px;background:#fff;box-shadow:2px 2px 0 #111}
+.agechips button[aria-pressed=true]{background:#111;color:#FFE135}
+.agechips button:focus-visible{outline:3px solid #2340FF}
+.agegrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,1fr);gap:16px;align-items:start}
+@media(max-width:820px){.agegrid{grid-template-columns:1fr}}
+.agetop h3{margin:.2rem 0 .3rem;font-size:1.05rem}
+.agetop ol{margin:.2rem 0 .8rem;padding-left:1.3rem}
+.agetop li{margin:.25rem 0}
+.swF{color:#111}
+.swM{color:#111}
+.heat{border-collapse:separate;border-spacing:3px;font-size:.78rem;min-width:820px}
+.heat th{font:700 .72rem "Space Mono",monospace;padding:2px 4px;white-space:nowrap}
+.heat th.rowh{text-align:right;font:600 .82rem "Bricolage Grotesque",sans-serif}
+.heat td{border:1.5px solid #111;text-align:center;font:700 .7rem "Space Mono",monospace;padding:5px 2px;cursor:pointer;min-width:46px}
+.heat td.na{border-color:#DDD;color:#aaa;cursor:default}
+.heat td.cur,.heat th.cur{outline:3px solid #2340FF;outline-offset:1px}
+.heat td:hover{outline:3px solid #111}
+#modal{position:fixed;inset:0;background:rgba(17,17,17,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.mbox{background:#fff;border:3px solid #111;box-shadow:8px 8px 0 #111;max-width:460px;width:100%;padding:20px 22px;position:relative;color:#111}
+.mbox h2{margin:.5rem 0 .4rem;font-size:1.6rem;letter-spacing:-.02em}
+.mclose{all:unset;cursor:pointer;position:absolute;right:10px;top:4px;font-size:1.8rem;font-weight:700}
+image.mk0{filter:grayscale(1);opacity:.7}
+button:focus-visible,select:focus-visible,input:focus-visible,.barcode div:focus-visible{outline:3px solid var(--cob);outline-offset:2px}
+.share{font:inherit;font-weight:700;font-size:.85rem;background:#fff;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:5px 10px;cursor:pointer}
+.share:hover{background:var(--lemon)}
+/* Hero background stripes (one per condition), drawn by app.js */
+.hero-full #hbg{display:flex}
+.hero-full #hbg div{flex:1;border-left:1.5px solid rgba(17,17,17,.55)}
+.hero-full #hbg div:first-child{border-left:none}
+.hero-full::before{pointer-events:none}
+.hero-full #hbg{pointer-events:auto}
+/* Stat boxes that open a finding */
+button.stat-box{text-align:left;font:inherit;cursor:pointer;width:100%}
+button.stat-box:hover,button.stat-box:focus-visible{background:#FFF6C2}
+.tip{position:fixed;z-index:1000}
+/* Tile map fits narrow cards */
+.tiles{grid-template-columns:repeat(8,minmax(0,1fr))}
+.tile{min-width:0;overflow:hidden;font-size:.7rem}
+.tile small{font-size:.58rem;white-space:nowrap}
+/* Tables sit directly on the white panel (no Bootstrap table background) */
+.page-columns .column-page table.heat,.page-columns .column-page table.ageheat{background:transparent !important}
+/* By age: grid on top, the age summary underneath, so the grid fits without scrolling */
+.agegrid{grid-template-columns:1fr !important}
+.agetop{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;align-items:start}
+.agetop .eyebrow,.agetop>p.note{grid-column:1/-1}
+.agetop .eyebrow{justify-self:start;margin-bottom:6px}
+@media(max-width:700px){.agetop{grid-template-columns:1fr}}
+/* Space between a wide block and the next heading, as elsewhere */
+main.content > .column-page{margin-bottom:2rem}

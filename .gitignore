@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+/.quarto/
+**/*.quarto_ipynb
+
+# Large data files: rebuild with scripts/01_fetch_ccdss.py and scripts/02_clean_ccdss.py
+data/raw/
+data/clean/ccdss_tidy.csv
+_to_delete/

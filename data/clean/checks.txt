@@ -1,0 +1,19 @@
+PASS  Every raw row kept
+PASS  No duplicate rows
+PASS  Every code matched a name
+PASS  Only Female, Male, Both sexes
+PASS  No unknown quality flags
+PASS  Unreported rows have no numbers
+PASS  No published count under 10
+PASS  Reported rows all have a rate
+PASS  Rates sit inside their 95% CI
+PASS  Prevalence between 0 and 100%
+PASS  Years run 2000 to 2024
+
+Rows by reliability:
+reliability
+interpret with caution (CV 16.6% to 33.3%)     17931
+not available                                   1884
+not reported                                   14322
+reported                                      234740
+suppressed (count under 10)                    18415

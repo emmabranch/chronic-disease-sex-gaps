@@ -1,0 +1,22 @@
+dis_id,condition
+1,"Diabetes mellitus (types combined), excluding gestational diabetes"
+2,"Hypertension, excluding gestational hypertension"
+5,Schizophrenia
+6,Asthma
+7,Chronic obstructive pulmonary disease (COPD)
+8,Ischemic heart disease
+9,Acute myocardial infarction
+11,Heart failure
+12,Stroke
+14,Multiple sclerosis
+15,"Parkinsonism, including Parkinson disease"
+16,"Dementia, including Alzheimer disease"
+17,Epilepsy
+19,Osteoporosis
+25,Osteoarthritis
+26,Gout and other crystal arthropathies
+27,Rheumatoid arthritis
+28,Juvenile idiopathic arthritis
+39,"Multimorbidity, 2+ conditions"
+40,"Multimorbidity, 3+ conditions"
+41,Autism

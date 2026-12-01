@@ -1,0 +1,45 @@
+---
+title: "Deep dive"
+subtitle: 'Three standard analyses of the sex gaps, using the CCDSS data on this site. Charts show Canada and its provinces and territories for 2024-25 unless stated.'
+---
+
+::: {.column-page}
+```{=html}
+<div data-page="deep"><div class="seg" id="deepm" role="group" aria-label="Measure" style="margin:4px 0 6px"><button data-m="3" aria-pressed="true">New diagnoses</button><button data-m="1" aria-pressed="false">Living with it</button></div>
+<p class="note" id="deepmnote"></p></div>
+```
+:::
+
+## 1. How big is the gap between females and males, in relative and absolute terms?
+
+::: {.column-page}
+```{=html}
+<p class="dsum" id="d1sum"></p>
+<p class="note">Dots: female to male ratio with 95% CI. Bars: extra cases, to the left if more in males and to the right if more in females.</p><div class="panel" style="overflow-x:auto"><svg id="d1" role="img" aria-label="Female to male ratio and rate difference by condition"></svg></div>
+<details class="note dmeth"><summary>How this was worked out</summary><p>Ratio: female age-standardized rate divided by male rate, with a 95% confidence interval from PHAC's published intervals on the log scale. Rate difference: female rate minus male rate, with a 95% confidence interval assuming the two estimates are independent. Both are for Canada, 2024-25. Age-standardized rates are per the population each condition covers (for example, people aged 40 and over for osteoporosis), so differences are per that population, not per all Canadians.</p></details>
+<button class="share dcsv" data-csv="1">Download results (CSV)</button>
+```
+:::
+
+## 2. Does the gap between females and males really differ between provinces?
+
+::: {.column-page}
+```{=html}
+<p class="dsum" id="d2sum"></p>
+<div class="panel" style="overflow-x:auto"><svg id="d2" role="img" aria-label="Random-effects summary of female to male ratios across provinces and territories"></svg></div>
+<details class="note dmeth"><summary>How this was worked out</summary><p>For each condition, the 13 provincial and territorial ratios (log scale) were combined in a random-effects meta-analysis (DerSimonian and Laird). "Typical spread" is the between-place standard deviation (tau) shown as a percentage. The prediction interval shows where a typical province's ratio would be expected to fall. I&sup2; is also shown, but because CCDSS estimates are very precise, I&sup2; is high for almost every condition and says little here. Places with suppressed or unreliable estimates are left out, and conditions with fewer than 5 places are not shown. Canada's own estimate is not included in the pooling.</p></details>
+<button class="share dcsv" data-csv="2">Download results (CSV)</button>
+```
+:::
+
+## 3. Is the gap between females and males changing over time?
+
+::: {.column-page}
+```{=html}
+<p class="dsum" id="d3sum"></p>
+<p class="note"><b style="color:#2340FF">Blue ▼</b> the gap is shrinking (narrowing). <b>Yellow ▲</b> the gap is growing (widening). Black: flipped from one sex to the other. Grey: no clear change.</p><div class="panel" style="overflow-x:auto"><svg id="d3" role="img" aria-label="Average yearly change in the female to male ratio, Canada"></svg></div>
+<details class="note dmeth"><summary>How this was worked out</summary><p>For Canada, the log ratio was regressed on year using weighted least squares (weights from each year's variance, with the error scaled to the spread of the residuals). The slope is shown as the average percent change in the ratio per year, with a 95% confidence interval. "Narrowing" means the ratio is moving towards 1 (equal), "widening" means away from 1, and "flipped" means it crossed from one side to the other by more than 5%. Years are fitted as a straight line, so short-term changes (for example, coding changes or the COVID-19 pandemic) are smoothed over, and year-to-year correlation is not modelled. Trends in "living with it" change slowly by nature, so new diagnoses are the better guide to what is happening now.</p></details>
+<button class="share dcsv" data-csv="3">Download results (CSV)</button>
+```
+:::
+
