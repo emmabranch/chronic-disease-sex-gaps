@@ -4,6 +4,8 @@ An interactive website comparing how often 21 chronic conditions are recorded in
 
 **Live site:** [emmabranch.github.io/chronic-disease-sex-gaps](https://emmabranch.github.io/chronic-disease-sex-gaps/) | **Code:** this repository | **More projects:** [github.com/emmabranch](https://github.com/emmabranch)
 
+![Tipping the Scales project card](images/social-preview.png)
+
 ## What it does
 
 - Downloads the Canadian Chronic Disease Surveillance System (CCDSS) open data from the Public Health Agency of Canada and cleans it to one tidy table (287,000 rows).
@@ -40,3 +42,18 @@ An interactive website comparing how often 21 chronic conditions are recorded in
 - `assets/js/app.js`: the interactive charts (plain JavaScript and SVG, no libraries)
 - `assets/css/app.css`: chart and control styles
 - `theme.scss`: this project's colours; `brand.scss`, `_brand.yml`, and `footer.html` come from the shared portfolio brand kit
+
+## Limitations
+
+- **Recorded, not true, prevalence.** Rates count people with a diagnosis recorded in physician billing and hospital records. Sex differences in recorded rates can reflect differences in health care use, testing, and diagnosis, not only in disease occurrence.
+- **Sex only.** Sex is as recorded in provincial and territorial health insurance registries. The data do not describe gender.
+- **Approximate intervals.** Confidence intervals for the ratios are derived from PHAC's published intervals on the log scale, assuming the female and male estimates are independent.
+- **Missing estimates.** Estimates that PHAC suppressed or did not report are left out, so some smaller provinces and territories have gaps.
+- **Age.** The age page uses crude rates within age groups for the latest year only.
+- **Explanations are not tested here.** Reasons given for each finding come from published research and are possible explanations, not results of this analysis.
+
+## About me
+
+I'm Emma Branch, an epidemiologist and data analyst in British Columbia, and a PhD candidate in Population and Public Health at the University of British Columbia. I've spent about 10 years working with health research data, including registry analytics, REDCap database design, data governance, and performance measurement. I mostly work in R, SAS, and SQL, and build reports and tools with Quarto, Shiny, leaflet, and Power BI. Lately I've been applying the same habits to environmental and ocean data, mostly because I like maps and fish.
+
+[More projects](https://github.com/emmabranch) · [LinkedIn](https://www.linkedin.com/in/embranch/) · emma.branch@gmail.com
