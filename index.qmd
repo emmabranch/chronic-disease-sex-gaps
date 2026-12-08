@@ -13,7 +13,7 @@ title: "Tipping the Scales"
 
 [Portfolio project · Python · Quarto · open data]{.eyebrow}
 
-# Tipping the scales. [Who gets diagnosed, across Canada.]{.accent}
+# Tipping the Scales. [Who gets diagnosed, across Canada.]{.accent}
 
 Recorded rates of 21 chronic conditions in women and men, for every province and territory, 2000-01 to 2024-25.
 
