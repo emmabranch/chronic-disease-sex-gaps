@@ -4,7 +4,7 @@
     "href": "about.html",
     "title": "About the data",
     "section": "",
-    "text": "The data: the Canadian Chronic Disease Surveillance System (CCDSS) from the Public Health Agency of Canada, 2000-01 to 2024-25. Years are fiscal years, so \"2024\" means April 2024 to March 2025.\n\"Recorded\" rates: people with a diagnosis recorded in doctor billing and hospital records. People who have a condition but haven't been diagnosed aren't counted.\nSex: as recorded in provincial and territorial health insurance registries.\nThe ratio: the female rate divided by the male rate, using age-standardized rates so places with older or younger populations can be compared. Above 1 means recorded more in females; below 1, more in males.\nUncertainty: each ratio has a 95% confidence interval built from PHAC's published intervals. Wide intervals mean we can't be sure.\n\"Different from Canada\": only flagged when the intervals don't overlap and the ratio differs by more than 10%.\nThe age page: uses crude rates within each age group, for the latest year only.\nThe findings: every number was checked against the CCDSS data and holds across the last 3 years. Reasons come from published research and are possible explanations, not proof.\nLeft out: estimates that PHAC suppressed or didn't report. Estimates marked \"interpret with caution\" are shown with an open circle.\nWhat this can't tell you: a difference in recorded rates can come from who gets tested and diagnosed, not only from who gets ill."
+    "text": "The data: the Canadian Chronic Disease Surveillance System (CCDSS) from the Public Health Agency of Canada, 2000-01 to 2024-25. Years are fiscal years, so \"2024\" means April 2024 to March 2025.\n\"Recorded\" rates: people with a diagnosis recorded in doctor billing and hospital records. People who have a condition but haven't been diagnosed aren't counted.\nSex: as recorded in provincial and territorial health insurance registries.\nThe ratio: the female rate divided by the male rate, using age-standardized rates so places with older or younger populations can be compared. Above 1 means recorded more in females; below 1, more in males.\nUncertainty: each ratio has a 95% confidence interval built from PHAC's published intervals. A wide interval means the true ratio could be well above or below the estimate.\n\"Different from Canada\": only flagged when the intervals don't overlap and the ratio differs by more than 10%. Requiring intervals not to overlap is a conservative rule, so some real differences may go unflagged.\nThe age page: uses crude rates within each age group, for the latest year only.\nThe findings: every number was checked against the CCDSS data and holds across the last 3 years. Reasons come from published research and are possible explanations, not proof.\nLeft out: estimates that PHAC suppressed or didn't report. Estimates marked \"interpret with caution\" are shown with an open circle.\nWhat this can't tell you: a difference in recorded rates can come from who gets tested and diagnosed, not only from who gets ill."
   },
   {
     "objectID": "about.html#getdata",
@@ -32,7 +32,21 @@
     "href": "index.html",
     "title": "Tipping the Scales",
     "section": "",
-    "text": "Portfolio project · Python · Quarto · open data\n\nTipping the Scales. Who gets diagnosed, across Canada.\nRecorded rates of 21 chronic conditions in women and men, for every province and territory, 2000-01 to 2024-25.\nSee the findings Explore the data Code on GitHub"
+    "text": "Portfolio project · Python · Quarto · open data\n\n\nRecorded rates of 21 chronic conditions in females and males, for every province and territory, 2000-01 to 2024-25.\nSee the findings Explore the data Code on GitHub"
+  },
+  {
+    "objectID": "index.html#what-this-is",
+    "href": "index.html#what-this-is",
+    "title": "Tipping the Scales",
+    "section": "What this is",
+    "text": "What this is\nSome chronic conditions are recorded far more often in one sex than the other. This site uses the Public Health Agency of Canada’s Canadian Chronic Disease Surveillance System (CCDSS) to show where recorded rates differ between females and males, by how much, and how that has changed since 2000-01.\n\nRecorded rates, not true rates. The CCDSS counts diagnoses in doctor billing and hospital records. A gap can come from who gets tested and diagnosed, not only from who gets ill.\nRatios with uncertainty. Each gap is the female age-standardized rate divided by the male rate, with a 95% confidence interval.\nReasons are possibilities. Explanations come from published research. They are possible explanations, not proof."
+  },
+  {
+    "objectID": "index.html#whats-here",
+    "href": "index.html#whats-here",
+    "title": "Tipping the Scales",
+    "section": "What’s here",
+    "text": "What’s here\n\nFindings: 14 findings, each checked against the data and consistent across the last 3 years.\nExplore: pick a place, measure, and year, then click any condition.\nEvery gap: every condition in every province and territory, compared with Canada.\nBy age: how the gap changes with age.\nSince 2000: what has changed since 2000-01.\nDeep dive: three standard analyses of the sex gaps.\nAbout the data: definitions, downloads, and how to cite."
   },
   {
     "objectID": "explore.html",

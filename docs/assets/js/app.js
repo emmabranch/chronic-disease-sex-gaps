@@ -407,8 +407,8 @@ function armSVG(){const W=760,H=270;let s=`<svg xmlns="http://www.w3.org/2000/sv
  s+=`<text x="380" y="254" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="17" fill="#111">My sex gap tattoos: ${GOT.size} of 14 found</text></svg>`;return s;}
 function drawArm(){}
 const FINDS=[
- {big:"1 in 2",t:"girls for every boy in new autism diagnoses, up from 1 in 4 in 2000-01"},
- {big:"1.25×",t:"more stroke recorded in women than in men aged 20 to 34"},
+ {big:"1:2",t:"girl-to-boy ratio in new autism diagnoses, up from 1:4 in 2000-01"},
+ {big:"1.25×",t:"more stroke recorded in females than males aged 20 to 34"},
  {big:"5.3×",t:"more osteoporosis recorded in females than males in New Brunswick (Canada: 3.5×)"}];
 if($("finds")){$("finds").innerHTML=FINDS.map((f,i)=>`<button class="stat-box find" data-i="${i}"><span class="num">${f.big}</span><span class="lab">${f.t}</span></button>`).join("");}
 const FG=[10,6,1];document.querySelectorAll(".find").forEach(b=>b.onclick=()=>openGem(FG[+b.dataset.i]));

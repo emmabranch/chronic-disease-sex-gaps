@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-06df27c8158acedd5d263560cd4ba62e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8e062334cd357bfd47982a24cbe309ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0d0c59d0b40bc2d2016e5a2fb3880375.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-8e062334cd357bfd47982a24cbe309ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a6a4326afda87e2ebaeb080548bef4cc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-983ff08b6a054f8a54fc84fb581b74fc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a6a4326afda87e2ebaeb080548bef4cc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -181,8 +181,8 @@ ul.task-list li input[type="checkbox"] {
 <li><b>"Recorded" rates:</b> people with a diagnosis recorded in doctor billing and hospital records. People who have a condition but haven't been diagnosed aren't counted.</li>
 <li><b>Sex:</b> as recorded in provincial and territorial health insurance registries.</li>
 <li><b>The ratio:</b> the female rate divided by the male rate, using age-standardized rates so places with older or younger populations can be compared. Above 1 means recorded more in females; below 1, more in males.</li>
-<li><b>Uncertainty:</b> each ratio has a 95% confidence interval built from PHAC's published intervals. Wide intervals mean we can't be sure.</li>
-<li><b>"Different from Canada":</b> only flagged when the intervals don't overlap and the ratio differs by more than 10%.</li>
+<li><b>Uncertainty:</b> each ratio has a 95% confidence interval built from PHAC's published intervals. A wide interval means the true ratio could be well above or below the estimate.</li>
+<li><b>"Different from Canada":</b> only flagged when the intervals don't overlap and the ratio differs by more than 10%. Requiring intervals not to overlap is a conservative rule, so some real differences may go unflagged.</li>
 <li><b>The age page:</b> uses crude rates within each age group, for the latest year only.</li>
 <li><b>The findings:</b> every number was checked against the CCDSS data and holds across the last 3 years. Reasons come from published research and are possible explanations, not proof.</li>
 <li><b>Left out:</b> estimates that PHAC suppressed or didn't report. Estimates marked "interpret with caution" are shown with an open circle.</li>

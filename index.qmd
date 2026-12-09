@@ -15,7 +15,7 @@ title: "Tipping the Scales"
 
 # Tipping the Scales. [Who gets diagnosed, across Canada.]{.accent}
 
-Recorded rates of 21 chronic conditions in women and men, for every province and territory, 2000-01 to 2024-25.
+Recorded rates of 21 chronic conditions in females and males, for every province and territory, 2000-01 to 2024-25.
 
 [See the findings](findings.qmd){.btn .btn-accent} [Explore the data](explore.qmd){.btn .btn-ghost} [Code on GitHub](https://github.com/emmabranch/chronic-disease-sex-gaps){.btn .btn-ghost}
 
@@ -28,3 +28,21 @@ Recorded rates of 21 chronic conditions in women and men, for every province and
 ```{=html}
 <div class="stat-row lift" id="finds" data-page="home" aria-label="Key findings"></div>
 ```
+
+## What this is
+
+Some chronic conditions are recorded far more often in one sex than the other. This site uses the Public Health Agency of Canada's Canadian Chronic Disease Surveillance System (CCDSS) to show where recorded rates differ between females and males, by how much, and how that has changed since 2000-01.
+
+- **Recorded rates, not true rates.** The CCDSS counts diagnoses in doctor billing and hospital records. A gap can come from who gets tested and diagnosed, not only from who gets ill.
+- **Ratios with uncertainty.** Each gap is the female age-standardized rate divided by the male rate, with a 95% confidence interval.
+- **Reasons are possibilities.** Explanations come from published research. They are possible explanations, not proof.
+
+## What's here
+
+- [Findings](findings.qmd): 14 findings, each checked against the data and consistent across the last 3 years.
+- [Explore](explore.qmd): pick a place, measure, and year, then click any condition.
+- [Every gap](every-gap.qmd): every condition in every province and territory, compared with Canada.
+- [By age](by-age.qmd): how the gap changes with age.
+- [Since 2000](since-2000.qmd): what has changed since 2000-01.
+- [Deep dive](deep-dive.qmd): three standard analyses of the sex gaps.
+- [About the data](about.qmd): definitions, downloads, and how to cite.
