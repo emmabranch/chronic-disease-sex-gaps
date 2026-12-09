@@ -37,7 +37,7 @@ website:
       - href: deep-dive.qmd
         text: Deep dive
       - href: about.qmd
-        text: About the data
+        text: About
     right:
       - icon: github
         href: https://github.com/emmabranch/chronic-disease-sex-gaps

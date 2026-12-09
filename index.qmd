@@ -45,4 +45,4 @@ Some chronic conditions are recorded far more often in one sex than the other. T
 - [By age](by-age.qmd): how the gap changes with age.
 - [Since 2000](since-2000.qmd): what has changed since 2000-01.
 - [Deep dive](deep-dive.qmd): three standard analyses of the sex gaps.
-- [About the data](about.qmd): definitions, downloads, and how to cite.
+- [About](about.qmd): definitions, downloads, and how to cite.
