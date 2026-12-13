@@ -1,5 +1,7 @@
 # Tipping the Scales: sex differences in recorded chronic disease across Canada
 
+[![Monthly build check](https://github.com/emmabranch/chronic-disease-sex-gaps/actions/workflows/monthly-check.yml/badge.svg)](https://github.com/emmabranch/chronic-disease-sex-gaps/actions/workflows/monthly-check.yml)
+
 An interactive website comparing how often 21 chronic conditions are recorded in females and males, for Canada and every province and territory, from 2000-01 to 2024-25.
 
 **Live site:** [emmabranch.github.io/chronic-disease-sex-gaps](https://emmabranch.github.io/chronic-disease-sex-gaps/) | **Code:** this repository | **More projects:** [github.com/emmabranch](https://github.com/emmabranch)
